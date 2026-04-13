@@ -1,0 +1,6 @@
+@AspDotNetDemo_HostAddress = http://localhost:5292
+
+GET {{AspDotNetDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
